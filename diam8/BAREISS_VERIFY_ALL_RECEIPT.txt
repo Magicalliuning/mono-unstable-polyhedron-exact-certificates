@@ -1,0 +1,16 @@
+Zero-float exact Bareiss Sylvester replay receipt (cert_exact_bareiss.py --verify-all)
+All 10/10 asymmetric diam <= 8 slices (1,058 boxes) verified:
+
+ZERO-FLOAT EXACT BAREISS REPLAY [h5]: 2094/2094 atoms PASS | empty_ok=2 | dt=0.67s (0.048s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h6]: 62432/62432 atoms PASS | empty_ok=2 | dt=20.13s (0.121s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h6_v1]: 7499/7499 atoms PASS | empty_ok=0 | dt=2.56s (0.111s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h7]: 42018/42018 atoms PASS | empty_ok=0 | dt=13.96s (0.303s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h7_v1_875]: 170268/170268 atoms PASS | empty_ok=0 | dt=61.26s (0.313s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h7_v2_875]: 17409/17409 atoms PASS | empty_ok=0 | dt=6.56s (0.285s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h8]: 515207/515207 atoms PASS | empty_ok=9 | dt=210.16s (0.488s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h8_v1_875]: 56902/56902 atoms PASS | empty_ok=0 | dt=25.68s (0.558s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h8_v2_875]: 95249/95249 atoms PASS | empty_ok=0 | dt=44.55s (0.579s/box) | fails={}
+ZERO-FLOAT EXACT BAREISS REPLAY [h8_v3_875]: 23069/23069 atoms PASS | empty_ok=0 | dt=11.24s (0.489s/box) | fails={}
+=== VERIFY-ALL DONE: all_ok=True total_zlib=144825273B total_replay_dt=396.76s ===
+
+Total: 992,147 / 992,147 atoms PASS | empty_ok=13 | fails={}
